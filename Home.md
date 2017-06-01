@@ -2,9 +2,9 @@
 1. Finished data input for more than 200 symptoms and will finish the data input by the end of tomorrow.  
 2. I have marked the symptoms with ambiguous description with yellow and after putting all the data into the file, I will check the yellow shells again to make sure that all the ambiguous symptoms get the right classification.  
 3. Some of the problems that we had today include:  
-     a. Some of the different symptoms have the same code so we will append something in the code to distinguish two symptoms. (e.g. F16.10 and F16.20)
-     b. Some of the evidence have a group of evidence as identifier. We will have that group of evidence as the "evidence of the evidence", which means put the index of the main evidence they support in the column "evidence_for".   
-     c. Normally for some symptoms, there is a smallest number of evidence which are identifiers. However, some of these symptoms have different most_recent_episode. For example, <em>"as manifested by the presence of at least three of the following 15 criteria in the past 12 months from any of the categories below, with at least one criterion present in the past 6 months."</em>
+     (a)   Some of the different symptoms have the same code so we will append something in the code to distinguish two symptoms. (e.g. F16.10 and F16.20)
+     (b)   Some of the evidence have a group of evidence as identifier. We will have that group of evidence as the "evidence of the evidence", which means put the index of the main evidence they support in the column "evidence_for".   
+     (c)   Normally for some symptoms, there is a smallest number of evidence which are identifiers. However, some of these symptoms have different most_recent_episode. For example, <em><b>"as manifested by the presence of at least three of the following 15 criteria in the past 12 months from any of the categories below, with at least one criterion present in the past 6 months."</b></em> We deal with such situation by creating two rows for different most_recent_episode. For example, in the case that I quote, we will put two rows; one will have 2 as the smallest number of evidence to be presented and the most recent episode should be "within 12 months" and the other row will have 1 as the smallest number of evidence to be presented and the most recent episode should be "within 6 months".
 
 
 # 05/30/2017  
