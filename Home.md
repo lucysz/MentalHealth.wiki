@@ -1,3 +1,7 @@
+# 05/31/2017  
+---
+
+
 # 05/30/2017  
 Today we finalize the format of data input and created the data file with a new format. We need to go through all the disorder in DSM-5 and just use the information provided in the diagnosis criteria. For the new format, we input the information based on each symptom but not on each disorder. For each symptom, we need to indicate that whether it is a symptom or evidence of a symptom, and if it is an evidence, which symptom it belongs to. Also some of the disorder, a certain number of evidence is required to present to be qualified as that kind of disorder, so we have another column that indicates the required number of evidence.  
 Task for tomorrow: 
