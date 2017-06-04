@@ -1,3 +1,15 @@
+# 06/01-02/2017
+Cleaning up the data file and filling in all the blank spaces. The input of data has been basically finished in this week and for next week, we will spend time going through all the data and fixing the mistakes. These two days, we spent most of time understanding the material in Chapter 17 and found better ways to encode all the information in the excel file. After the data being checked,we will put in into the JSON and work on the interface. Some questions that are still unsolved include:   
+ 
+<b> 1. When two episodes are related with each other. (e.g. B occurs within 24 hrs after A)</b>   
+We are thinking about creating another column to show such relationship.  
+<b> 2. Specifiers</b>  
+We have put almost all the data into the file but the specifiers for each disorder are still messy and disorganized. We have to think of a way to deal with such problem.   
+  
+The plan for next week:    
+Finishing data checking and cleaning.  
+Getting familiar with the coding in D3 and know about JSON file and the construction of the interface. 
+
 # 05/31/2017  
 1. Finished data input for more than 200 symptoms and will finish the data input by the end of tomorrow.  
 
