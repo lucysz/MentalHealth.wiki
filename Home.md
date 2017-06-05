@@ -5,7 +5,12 @@ We started a new version of the data file. We separated the data into two data f
 <b><i>"Among 15 of the criteria, 3 have to be presented in the past 12 months and at least one should be within 6 months..."</i></b>  
 We don't know which 3 will present and we are also unclear which one should be within 6 months.   
 2. Some of the timeOfOnset is wired.   
-For example, there is one saying that "within 1 minutes of injection....", so the time of onset should be 1/1440 days as we use day as our unit. 
+For example, there is one saying that "within 1 minutes of injection....", so the time of onset should be 1/1440 days as we use "day" as our unit.   
+3. We need to be really careful when encoding the data as there is much duplication of symptoms and we don't like duplication.    
+<b>To Do List for Tomorrow:</b>   
+1. Continuing encoding the data and finish more than half of the data input.   
+2. Figure out how to solve the questions that I had for today.   
+3. Double check the duplication of the symptoms. 
 
 # 06/01-02/2017
 Cleaning up the data file and filling in all the blank spaces. The input of data has been basically finished in this week and for next week, we will spend time going through all the data and fixing the mistakes. These two days, we spent most of time understanding the material in Chapter 17 and found better ways to encode all the information in the excel file. After the data being checked,we will put in into the JSON and work on the interface. Some questions that are still unsolved include:   
