@@ -1,3 +1,12 @@
+# 06/05/2017
+We started a new version of the data file. We separated the data into two data files: one is the node file, containing all the information about the symptoms and evidence; the other one is the connection file, containing information that connects the nodes together. In this case, we shrinked the width of the data file(but why we don't like wide data file???) and make it better for construction of the decision tree. We now have rows of all the elements in our original versions, such as the age of onset, the number of evidence required, the chapter number and the codes of all disorder, etc. Each row has its index, detailed information and the type of the information. For the other file, we have columns "From","To" and "Type". We give different attributes to the symptom by constructing the path from evidence, chapter, general_duration, etc to the code,which represents different disorder. We have 4000+ data to reorganize and we have finished about 1/4 by the end of today. So there is still a long way to go in next few days. 
+<b>Some of the questions I have include: </b>   
+1. Encoding some traits of the disorder is still unclear. For example:  
+<b><i>"Among 15 of the criteria, 3 have to be presented in the past 12 months and at least one should be within 6 months..."</i></b>  
+We don't know which 3 will present and we are also unclear which one should be within 6 months.   
+2. Some of the timeOfOnset is wired.   
+For example, there is one saying that "within 1 minutes of injection....", so the time of onset should be 1/1440 days as we use day as our unit. 
+
 # 06/01-02/2017
 Cleaning up the data file and filling in all the blank spaces. The input of data has been basically finished in this week and for next week, we will spend time going through all the data and fixing the mistakes. These two days, we spent most of time understanding the material in Chapter 17 and found better ways to encode all the information in the excel file. After the data being checked,we will put in into the JSON and work on the interface. Some questions that are still unsolved include:   
  
