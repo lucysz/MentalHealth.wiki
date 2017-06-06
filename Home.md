@@ -1,3 +1,13 @@
+# 06/06/2017  
+
+Finishing 360 rows in total for today and yesterday.   
+<b>Some thoughts about today's work:</b>   
+1. Each time input something in the dataset file, we need to check whether there has already been same information containing in the file.   
+2. If it is impossible to encode some features in the file, we will simplify the code and accept minor mistake.  
+3. The presentation today is really helpful. It is really important to question some existing models and thoughts which are inherently biased.   
+4. Still working on data input and hopefully will finish half of the data by the end of tomorrow. 
+
+
 # 06/05/2017
 We started a new version of the data file. We separated the data into two data files: one is the node file, containing all the information about the symptoms and evidence; the other one is the connection file, containing information that connects the nodes together. In this case, we shrinked the width of the data file(but why we don't like wide data file???) and make it better for construction of the decision tree. We now have rows of all the elements in our original versions, such as the age of onset, the number of evidence required, the chapter number and the codes of all disorder, etc. Each row has its index, detailed information and the type of the information. For the other file, we have columns "From","To" and "Type". We give different attributes to the symptom by constructing the path from evidence, chapter, general_duration, etc to the code,which represents different disorder. We have 4000+ data to reorganize and we have finished about 1/4 by the end of today. So there is still a long way to go in next few days. 
 <b>Some of the questions I have include: </b>   
