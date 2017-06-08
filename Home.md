@@ -1,3 +1,9 @@
+# 06/07/2017
+
+Finishing my part and working on the row 700-800. Tomorrow I will spend part of time on the mental health and part of time on the 3D modeling.   
+Today Mr. G. Grinstein was invited to give us reviews and suggestions about our projects and I found it really helpful for our survival center project. 
+
+
 # 06/06/2017  
 
 Finishing 360 rows in total for today and yesterday.   
