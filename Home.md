@@ -1,7 +1,8 @@
 # 06/08/2017
 Today everyone finished the data input and finally we can call the end of the data cleaning part of the 4000+ symptoms. Something we are going to do include:  
-<b>1. Converting the csv file into a json file using python dictionary as the format of:  </b>
-{dx: XXX   
+<b>1. Converting the csv file into a json file using python dictionary as the format of:  </b>   
+
+<i>{dx: XXX   
 [name]  
 [chapter]  
 [evidence1]  
@@ -10,8 +11,9 @@ Today everyone finished the data input and finally we can call the end of the da
 [age of onset]   
 [gen_duration]  
 ...  
-}  
-<>2. Check the duplication of the data set.  </b> 
+}</i>   
+  
+<b>2. Check the duplication of the data set.  </b> 
 Bebcause everyone is doing different part and there is a lot of symptoms that are shared by several disorders, we might put the relationship or detailed description more than once in the two file. We will figure out as much deplication as possible. 
 
 # 06/07/2017
