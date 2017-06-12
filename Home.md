@@ -1,8 +1,14 @@
 # 06/09/2017
 
-  Today we started to check the duplication in the data set and I wrote the code that transferring a sample of the symptoms in the dictionary and I till tried to match the same index in the nodes and relationship files. Today we had a short talk with Jordan and discussed the things we would consider to deal with the data in next step:  
+  Today we started to check the duplication in the data set and I wrote the code that transferring a sample of the symptoms in the dictionary and I till tried to match the same index in the nodes and relationship files. Today we had a short talk with Jordan and discussed the things we would consider to deal with the data in next step:     
+   
+
   <b>1.</b> Some of the categories of the symptoms are invalid because we added some symptoms which were missing in the original data file but we did not record the categories of that symptoms in our new file. I think we might need to use the NLTK in python and try to match each symptom with its category(<b><i>or is there an easier way to do this?</i></b>).    
-  <b>2.</b> We now need to think about the questions to ask. Our goal is to make end points to be as close as possible to correct diagnosis within about 20 questions. So we need to think about the differentiators we are going to use. If the patient has rough idea about his/her symptoms, it is good. We can provide him/her some of the symptoms that distinguish two possible disorders that he/she described. If the patient has no idea what hs/she got, we might want to start with the "top" category. Top categories is kind of a relative ranking of the category based on how good of a predictor is it in getting us to right chapter. I think after we finish fixing the categories, we might need to calculate the frequency of each category and the category which can eliminate the most of possiblities become our top choices of questions to ask. (<b><i>Probably in R to figure out the frequency of each category.</i></b>)  
+  
+
+  <b>2.</b> We now need to think about the questions to ask. Our goal is to make end points to be as close as possible to correct diagnosis within about 20 questions. So we need to think about the differentiators we are going to use. If the patient has rough idea about his/her symptoms, it is good. We can provide him/her some of the symptoms that distinguish two possible disorders that he/she described. If the patient has no idea what hs/she got, we might want to start with the "top" category. Top categories is kind of a relative ranking of the category based on how good of a predictor is it in getting us to right chapter. I think after we finish fixing the categories, we might need to calculate the frequency of each category and the category which can eliminate the most of possiblities become our top choices of questions to ask. (<b><i>Probably in R to figure out the frequency of each category.</i></b>) 
+  
+ 
   <b>3.</b> Combining two sheets based on the same index and converting csv file into json file.
 
 # 06/08/2017
