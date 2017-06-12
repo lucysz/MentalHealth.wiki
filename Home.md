@@ -1,7 +1,6 @@
 # 06/09/2017
 
-    Today we started to check the duplication in the data set and I wrote the code that transferring a sample of the symptoms in the dictionary and I till tried to match the same index in the nodes and relationship files. Today we had a short talk with Jordan and discussed the things we would consider to deal with the data in next step:    
-  
+    Today we started to check the duplication in the data set and I wrote the code that transferring a sample of the symptoms in the dictionary and I till tried to match the same index in the nodes and relationship files. Today we had a short talk with Jordan and discussed the things we would consider to deal with the data in next step:  
     <b>1.</b> Some of the categories of the symptoms are invalid because we added some symptoms which were missing in the original data file but we did not record the categories of that symptoms in our new file. I think we might need to use the NLTK in python and try to match each symptom with its category(<b><i>or is there an easier way to do this?</i></b>).    
     <b>2.</b> We now need to think about the questions to ask. Our goal is to find the most accurate answer within 20 questions. So we need to think about the differentiators we are going to use. According to Jordan, a good differentiator would be the one whose answer would distinguish all possibility into half. And we might start with the catrgories for each symptoms. I think after we finish fixing the categories, we might need to calculate the frequency of each category. (Probably in R to figure out the frequency of each category.)  
     <b>3.</b> Combining two sheets based on the same index and converting csv file into json file.
