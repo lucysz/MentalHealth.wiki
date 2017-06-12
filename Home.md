@@ -13,7 +13,7 @@ Today everyone finished the data input and finally we can call the end of the da
 ...  
 }</i>   
   
-<b>2. Check the duplication of the data set.  </b> 
+<b>2. Check the duplication of the data set.  </b>    
 Bebcause everyone is doing different part and there is a lot of symptoms that are shared by several disorders, we might put the relationship or detailed description more than once in the two file. We will figure out as much deplication as possible. 
 
 # 06/07/2017
