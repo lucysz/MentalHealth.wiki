@@ -1,3 +1,6 @@
+# 06/12/2017
+Started to explore the text mining of different diagnosis. We finished the basic structure of the text similarity comparison python program. We used cosine similarity to compare how similar two sentences compared with each other. Cosine similarity is an interesting value that the closer the value to 1 the more similar two sentences will be. We used two sample diagnosis to test our program and it worked well. For next step, we want to find a way to input the whole text of DSM5 into python and compare any two of them. Jordan suggested us to build a matrix whose columns and rows are different diagnosis and the entries are different similarity values. Now we just ignore the influence of the acronyms, which means we just ignore the condition that different words have same meaning, which makes sense because the writers have certain habit of word usage and it is quite infrequent to use a lot of acronyms in one chapter. 
+
 # 06/09/2017
 
   Today we started to check the duplication in the data set and I wrote the code that transferring a sample of the symptoms in the dictionary and I till tried to match the same index in the nodes and relationship files. Today we had a short talk with Jordan and discussed the things we would consider to deal with the data in next step:     
