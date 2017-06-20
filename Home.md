@@ -1,3 +1,13 @@
+# 06/20/2017
+Things we have finished today:  
+<b> 1. </b> We have finished all the to-do list things of yesterday. We have the code prepared to calculate the cosine similarity between any two of the diagnoses and input the data directly into the csv file as a data frame.   
+<b> 2. </b> We tested the code with sample lists of diagnoses and it works pretty well.  
+<b> 3. </b> We have the plain text file but the file also contains many other unimportant information.  
+Things we will finish by the end of tomorrow:  
+<b> 1. </b>Convert the csv file to json file.  
+<b> 2. </b>Clean the text file and make it only contain the relevant things we need.  
+<b> 3. </b>Try to run the whole text file in the python program and get the data frame that we want. Then put the data frame in the adjacency matrix and figure out how well the categories classification we have right now. 
+
 # 06/19/2017
 Finishing the simplified model of cosine similarity calculation between two diagnoses and finishing the test 4*4 matrix of cosine similarity and it works well. For example, the cosine value is 0.7 between F20.81: Schizophreniform Disorder and F20.9 which is Schizophrenia, which makes sense. For the next step, we want to input the whole text into the program and have a csv file to store the matrix information as the output. The things we want to finish by the end of tomorrow include:  
 <b>1.</b> Figuring out how to store a matrix in the csv file as the output.   
