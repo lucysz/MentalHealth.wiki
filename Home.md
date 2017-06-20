@@ -1,9 +1,11 @@
 # 06/20/2017
-<b><i>Things we have finished today:  </b></i>
+<b><i>Things we have finished today:  </b></i>  
+
 <b> 1. </b> We have finished all the to-do list things of yesterday. We have the code prepared to calculate the cosine similarity between any two of the diagnoses and input the data directly into the csv file as a data frame.   
 <b> 2. </b> We tested the code with sample lists of diagnoses and it works pretty well.  
 <b> 3. </b> We have the plain text file but the file also contains many other unimportant information.  
-<b><i>Things we will finish by the end of tomorrow: </b></i> 
+<b><i>Things we will finish by the end of tomorrow: </b></i>   
+
 <b> 1. </b>Convert the csv file to json file.  
 <b> 2. </b>Clean the text file and make it only contain the relevant things we need.  
 <b> 3. </b>Try to run the whole text file in the python program and get the data frame that we want. Then put the data frame in the adjacency matrix and figure out how well the categories classification we have right now. 
