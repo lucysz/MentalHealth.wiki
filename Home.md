@@ -1,4 +1,10 @@
-# 06/15-16 /2017
+# 06/19/2017
+Finishing the simplified model of cosine similarity calculation between two diagnoses and finishing the test 4*4 matrix of cosine similarity and it works well. For example, the cosine value is 0.7 between F20.81: Schizophreniform Disorder and F20.9 which is Schizophrenia, which makes sense. For the next step, we want to input the whole text into the program and have a csv file to store the matrix information as the output. The things we want to finish by the end of tomorrow include:  
+<b>1.</b> Figuring out how to store a matrix in the csv file as the output.   
+<b>2.</b> Testing for some other diagnoses and make sure the model makes sense.   
+<b>3.</b> Study the D3 adjacency matrix and understand how it works to clustering different elements. 
+
+# 06/15-16/2017
 Still working on the text mining things. Kelly found out the document about using the packages in Python to automatically make clusters from a bunch of texts. The tools we will use is K-means clustering, you can define the number of clusters that you want and each observation is assigned to a cluster (cluster assignment) so as to minimize the within cluster sum of squares. Next, the mean of the clustered observations is calculated and used as the new cluster centroid. Then, observations are reassigned to clusters and centroids recalculated in an iterative process until the algorithm reaches convergence. The document also introduces visualization of the clusters using matplotlib and mpld3 and the output will be a graph showing different clusters with different colors. However, I am a little confused about the file type of pkl in the sample of the document when the author was doing the K-mean clusters. So I went back to build the matrix of the cosine similarity first using Python and I just took sample of diagnosis of 4 and I am still working on the codes right now. On Monday, I will finish up the code. Some of the questions I have include:  
 
 <b>1.</b> There are more than 500 diagnosis and the matrix would be extremely large. What should we do with the enormous matrix?   
