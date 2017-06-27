@@ -1,3 +1,12 @@
+# 06/26/2017
+<b><i> Things we finished by the end of today:</b></i>  
+
+As the windows system cannot recognize the format of text file sent by Mac system, I have to copy and paste the online version of DSM. We have tried the cosine similarity matrix on diagnosis from Chapter 1 to Chapter 6 and it worked well and takes about 2.5 minutes to write the matrix into the csv file.  
+<b><i>Things we will finish by the end of tomorrow:</b></i>  
+1. Finishing the text file of the whole DSM and generate the matrix of all the diagnoses.   
+2. Try to set the different size of n-gram, maybe from 3 to 6.  
+3. Convert the matrix to the dictionary that can be used for adjacency matrix. 
+
 # 06/20/2017
 <b><i>Things we have finished today:  </b></i>  
 
@@ -5,6 +14,7 @@
 <b> 2. </b> We tested the code with sample lists of diagnoses and it works pretty well.  
 <b> 3. </b> We have the plain text file but the file also contains many other unimportant information.  
   
+
 
 <b><i>Things we will finish by the end of tomorrow: </b></i>   
 
