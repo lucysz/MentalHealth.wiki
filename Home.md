@@ -1,3 +1,14 @@
+# 06/27/2017
+<b><i> Things we finished by the end of today:</b></i>   
+1. Finishing copying and pasting all text from DSM-5 into the text file that is readable in the python program. (all text but exclude coding note and reference)  
+2. Testing the sample text from Chapter 1 to 15. We get rid of all the repetitive codes, missing code and some ASCII encoding that cannot be read by the python program on Mac.  
+3. The first 15 chapter takes about 22 minutes to run and we will try to run the whole text file on a faster computer tomorrow.   
+<b><i>Things we will finish by the end of tomorrow: </b></i>  
+1. Testing and checking the whole text file and trying to generate the cosine similarity matrix from whole text.  
+2. Creating the manually tagged categories and rearranging the data to generate another cosine similarity matrix. 
+
+
+
 # 06/26/2017
 <b><i> Things we finished by the end of today:</b></i>  
 
