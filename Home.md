@@ -1,3 +1,15 @@
+# 06/28/2017
+<b><i> Things we finished by the end of today:</b></i>  
+1. Finishing the whole DSM-5 diagnoses text and finishing the cosine matrix with n-gram size of 3.  
+2. Finishing converting samples of diagnoses cosine matrix into json file(still need to fix the format).  
+3. Start to work on the manually encoded category list.  
+4. Kelly has finished the adjacency matrix with D3 and waiting for the dictionaries of links and nodes.  
+<b><i>Things we will finish by the end of tomorrow: </b></i>   
+1. Try to change the size of n-gram and generate the cosine matrix of the whole DSM5 text again  
+2. Finishing the binary codes list of the manually encoded categories and converting the file into the cosine similarity matrix  
+3. Finishing both links and nodes dictionary and put them in Kelly's D3 program to compare.  
+4. Hopefully, get the conclusion of whether to create new categories or delete duplicated categories by the end of tomorrow.
+
 # 06/27/2017
 <b><i> Things we finished by the end of today:</b></i>   
 1. Finishing copying and pasting all text from DSM-5 into the text file that is readable in the python program. (all text but exclude coding note and reference)  
