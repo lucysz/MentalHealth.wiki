@@ -4,6 +4,7 @@
 2. Finishing converting samples of diagnoses cosine matrix into json file(still need to fix the format).  
 3. Start to work on the manually encoded category list.  
 4. Kelly has finished the adjacency matrix with D3 and waiting for the dictionaries of links and nodes.  
+  
 <b><i>Things we will finish by the end of tomorrow: </b></i>   
 1. Try to change the size of n-gram and generate the cosine matrix of the whole DSM5 text again  
 2. Finishing the binary codes list of the manually encoded categories and converting the file into the cosine similarity matrix  
