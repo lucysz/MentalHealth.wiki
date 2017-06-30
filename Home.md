@@ -1,3 +1,15 @@
+# 06/29/2017
+<b><i> Things we finished by the end of today:</b></i>  
+1. Finishing the whole DSM-5 diagnoses text cosine similarity matrix calculation with n-gram size of 6.  
+2. Finishing converting samples of diagnoses cosine matrix into two dictionaries that can be read into json file(still need to fix the format).  
+3. Finishing the manually encoded categories excel file and finishing the cosine similarity calculation for each pair of the diagnosis.  
+4. Finishing converting the matrix of manually encoded csv file into two dictionaries that can be read into json file. 
+  
+<b><i>Things we will finish by the end of tomorrow: </b></i>   
+1. Because the built-in blank space when we build the dictionaries and lists in python cannot be run by the adjacency matrix program. We need to find way to eliminate the blank spaces.  
+2. There are duplication in the dictionaries. For example, {source: F1, target: F2, value: 0} and {source: F2, target: F1, value: 0}. We need to find a way to get rid of these duplication.  
+3. After we can do the visualization with the adjacency matrix, we need to decide whether we need some new categories. 
+
 # 06/28/2017
 <b><i> Things we finished by the end of today:</b></i>  
 1. Finishing the whole DSM-5 diagnoses text and finishing the cosine matrix with n-gram size of 3.  
