@@ -1,3 +1,7 @@
+# 07/05/2017
+<b><i> Things we finished by the end of today:</b></i>  
+Finished the program of tf-idf values based on different sizes of word-chunks for different diagnoses. The objective of doing this is to filter out those irrelevant information and make the future clustering more efficient. Right now the tf-idf matrix just takes so much time to be generated. So what we want to do tomorrow is getting the generated tf-idf matrix, sorting the values within each column and then trying to find more efficient way of doing this. 
+
 # 06/29/2017
 <b><i> Things we finished by the end of today:</b></i>  
 1. Finishing the whole DSM-5 diagnoses text cosine similarity matrix calculation with n-gram size of 6.  
